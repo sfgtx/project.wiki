@@ -1,8 +1,10 @@
 See lessons
 
 Lesson1
+https://sfgtx.github.io/project/Lesson1/
 
 Lesson2
+https://sfgtx.github.io/project/Lesson2/index_main_page
 
 Lesson3
-https://sfgtx.github.io/project/Lesson3
+https://sfgtx.github.io/project/Lesson3/hotel_form.htm
